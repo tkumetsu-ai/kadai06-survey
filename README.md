@@ -6,11 +6,11 @@
 
 ## ③アプリのデプロイURL
 http://34.63.167.135/kadai06-survey/
-http://34.63.167.135/kadai06-survey/
 http://34.63.167.135/kadai06-survey/read.php
 http://34.63.167.135/kadai06-survey/graph.php
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
+※read.php、graph.phpにアクセスする際にID/PWを入力する必要があります。
 - ID: admin
 - PW: adminPassword
 
