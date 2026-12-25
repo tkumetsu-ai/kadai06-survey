@@ -1,0 +1,359 @@
+/* ===== 全ページ共通 ===== */
+body {
+    margin: 0;
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background: #fffdf7;
+}
+
+h2 {
+    padding-bottom: 8px;
+    border-bottom: 3px solid #f5b301;
+}
+
+/* hidden 属性の要素は、ほかの display 指定より優先して隠す */
+[hidden] {
+    display: none !important;
+}
+
+/* ===== 入力フォーム（index.php） ===== */
+.form-page {
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.contact-form {
+    padding: 8px 32px 32px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form dl {
+    margin: 0;
+}
+
+.contact-form dt {
+    margin-top: 28px;
+    font-weight: bold;
+}
+
+.contact-form dd {
+    margin: 8px 0 0;
+}
+
+/* ラジオボタン・チェックボックスの選択肢 */
+.contact-form dd label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+}
+
+.contact-form .radio-inline label {
+    display: inline-block;
+    margin-right: 24px;
+}
+
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: #f5b301; /* チェックの色をテーマカラーに */
+}
+
+.required-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 0 6px;
+    font-size: 12px;
+    font-weight: normal;
+    color: #fff;
+    background: #d9534f;
+    border-radius: 4px;
+    vertical-align: middle;
+}
+
+/* テキスト入力・セレクト・テキストエリア */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px; /* 16px 未満だと iPhone で入力時に拡大される */
+    font-family: inherit;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #f5b301;
+    box-shadow: 0 0 0 3px rgba(245, 179, 1, 0.3);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* 説明会の候補日時（表示されたとき目立つように枠で囲む） */
+.contact-form dd.seminar-row {
+    padding: 12px 16px;
+    background: #fdf7e6;
+    border-radius: 4px;
+}
+
+.contact-submit {
+    display: block;
+    margin: 36px auto 0;
+    padding: 14px 64px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    background: #f5b301;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.contact-submit:hover {
+    background: #e0a300;
+}
+
+@media (max-width: 480px) {
+    .contact-form {
+        padding: 8px 16px 24px;
+    }
+}
+
+/* ===== 回答一覧（read.php） ===== */
+.answer-list {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+/* 画面が狭いときは表だけ横スクロールさせる */
+.table-wrap {
+    overflow-x: auto;
+}
+
+.answer-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.answer-table th,
+.answer-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    vertical-align: top;
+}
+
+.answer-table th {
+    background: #f5b301;
+    color: #333;
+    white-space: nowrap;
+}
+
+/* 1行おきに薄い色を付けて読みやすくする */
+.answer-table tr:nth-child(even) td {
+    background: #fdf7e6;
+}
+
+.answer-table tr:hover td {
+    background: #fbecc0;
+}
+
+.answer-table .date-cell {
+    white-space: nowrap;
+}
+
+/* ページ送り（回答一覧） */
+.page-info {
+    margin: 16px 0 8px;
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.pagination a,
+.pagination .current {
+    min-width: 2.5em;
+    padding: 6px 10px;
+    border: 1px solid #f5b301;
+    border-radius: 4px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+}
+
+.pagination a:hover {
+    background: #fdf7e6;
+}
+
+/* 今いるページ */
+.pagination .current {
+    background: #f5b301;
+    font-weight: bold;
+}
+
+/* ページ移動のリンクボタン（回答一覧 ⇔ 集計グラフ） */
+.page-links {
+    margin-bottom: 16px;
+    text-align: right;
+}
+
+.page-links a {
+    display: inline-block;
+    padding: 8px 24px;
+    border: 1px solid #f5b301;
+    border-radius: 999px;
+    color: #333;
+    text-decoration: none;
+}
+
+.page-links a:hover {
+    background: #f5b301;
+}
+
+/* 集計グラフ */
+.chart-note {
+    color: #666;
+}
+
+.chart-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.chart-box {
+    position: relative; /* Chart.js がこの箱の大きさに合わせて描く */
+    height: 320px;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+/* 横幅いっぱいに広げるグラフ（説明会の日程別） */
+.chart-box-wide {
+    grid-column: 1 / -1;
+}
+
+/* 画面が狭いときはグラフを縦に並べる */
+@media (max-width: 768px) {
+    .chart-area {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== 確認画面（confirm.php）・完了画面（write.php） ===== */
+.confirm {
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.confirm-lead {
+    color: #666;
+}
+
+/* 項目名（左）と内容（右）を2列で並べる */
+.confirm-list {
+    display: grid;
+    grid-template-columns: 10em 1fr;
+    margin: 24px 0;
+    border-top: 1px solid #ddd;
+}
+
+.confirm-list dt,
+.confirm-list dd {
+    margin: 0;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.confirm-list dt {
+    font-weight: bold;
+    background: #fdf7e6;
+}
+
+.confirm-list dd {
+    word-break: break-all; /* 長いメールアドレスなどで枠からはみ出さないように */
+}
+
+.confirm-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.confirm-links a {
+    padding: 10px 24px;
+    border: 1px solid #f5b301;
+    border-radius: 4px;
+    color: #333;
+    text-decoration: none;
+}
+
+.confirm-links a:hover {
+    background: #f5b301;
+}
+
+/* 確認画面のボタン */
+.btn-back,
+.btn-submit {
+    padding: 12px 40px;
+    font-size: 16px;
+    font-family: inherit;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.btn-back {
+    color: #333;
+    background: #fff;
+    border: 1px solid #ccc;
+}
+
+.btn-back:hover {
+    background: #f5f5f5;
+}
+
+.btn-submit {
+    font-weight: bold;
+    color: #333;
+    background: #f5b301;
+    border: none;
+}
+
+.btn-submit:hover {
+    background: #e0a300;
+}
+
+/* スマホでは項目名と内容を縦に並べる */
+@media (max-width: 480px) {
+    .confirm-list {
+        grid-template-columns: 1fr;
+    }
+    .confirm-list dt {
+        border-bottom: none;
+    }
+}
