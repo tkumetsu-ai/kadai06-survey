@@ -5,11 +5,14 @@
 - 説明会の申し込みフォームを集計し、グラフ表示ができる
 
 ## ③アプリのデプロイURL
-デプロイしている場合はURLを記入（任意）
+http://34.63.167.135/kadai06-survey/
+http://34.63.167.135/kadai06-survey/
+http://34.63.167.135/kadai06-survey/read.php
+http://34.63.167.135/kadai06-survey/graph.php
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
-- ID: 不要
-- PW: 不要
+- ID: admin
+- PW: adminPassword
 
 ## ⑤工夫した点・こだわった点
 - フォーム画面を部品化し、他ページで呼び出し可能にした。
